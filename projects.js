@@ -6,7 +6,7 @@ const projects = [
     category: "Interactive installation",
     year: "2025",
     summary: "An AI-driven sculptural oracle that turns machine vision into poetic observations.",
-    description: "Mímir’s Vase is an artificial-intelligence-driven artefact that observes its surroundings and responds with poetic descriptions. Developed as a 3D-printed, servo-driven sculpture with a digital twin in Unreal Engine, it brings together computer vision, image captioning and a language model to explore machine perception, ritual and empathy.\n\nAfter testing revealed that the animatronic hardware was too fragile for long-term exhibition, the work was presented as an Unreal Engine simulation, broadcast as if from an unknown place. It was shown at SODA’s Dorkbot and the Academy of Fine Arts Warsaw’s Agentic Anxiety in 2025.",
+    description: "Mímir’s Vase is an artificial-intelligence-driven artefact that observes its surroundings and responds with poetic descriptions. Developed as a 3D-printed, servo-driven sculpture with a digital twin in Unreal Engine, it brings together computer vision, image captioning and a language model to explore machine perception, ritual and empathy.\n\nAfter testing revealed that the animatronic hardware was too fragile for long-term exhibition, the work was presented as an Unreal Engine simulation, broadcast as if from an unknown place. It was shown at SODA’s Dorkbot and as part of the British Council’s UK/Poland Season 2025 exhibition Agentic Anxiety at the Academy of Fine Arts Warsaw.",
     cover: "media/uploads/mimirs-vase/gallery-audience.jpg",
     coverAlt: "Visitors viewing Mímir’s Vase at an exhibition",
     media: [
@@ -19,20 +19,28 @@ const projects = [
       { type: "image", src: "media/uploads/mimirs-vase/vase-wireframe-render.png", alt: "Wireframe 3D model of the vase with its internal eye mechanism" }
     ],
     tools: ["Unreal Engine", "Computer vision", "Artificial intelligence", "Image captioning", "Animatronics", "3D printing"],
-    links: [],
+    links: [
+      { label: "Agentic Anxiety at the Academy of Fine Arts Warsaw", url: "https://asp.waw.pl/wystawa-agentic-anxiety/" }
+    ],
     files: []
   },
   {
     title: "Granny Jackson's Dead",
     category: "Immersive storytelling",
-    year: "",
-    summary: "A 360° VR film and holograms created with Big Telly.",
-    description: "For Granny Jackson's Dead, a project with Big Telly, Alasdair created a 360° film for virtual reality and a series of holograms. Further details and media will be added.",
-    cover: "",
-    coverAlt: "",
-    media: [],
+    year: "2024",
+    summary: "An immersive performance with Big Telly, named among The Stage's Top 50 Shows of 2024 and winner of Best Production in 2025.",
+    description: "Granny Jackson's Dead is an immersive performance created with Big Telly Theatre Company, combining live theatre and immersive technology to explore grief, memory and commemoration. Alasdair collaborated on the digital work, creating a 360° VR film and holograms.\n\nThe production was named one of The Stage's Top 50 Shows of 2024 and won Best Production at the Origin 1st Irish Theatre Festival Awards 2025.",
+    cover: "https://www.mmu.ac.uk/sites/default/files/styles/canvas_3_third/public/2024-05/Granny%20Jacksons%20Dead%20edited.jpg?itok=OLO_7s6H",
+    coverAlt: "The cast of Granny Jackson's Dead seated together in a living room",
+    media: [
+      { type: "image", src: "https://www.mmu.ac.uk/sites/default/files/styles/canvas_3_third/public/2024-05/Granny%20Jacksons%20Dead%20edited.jpg?itok=OLO_7s6H", alt: "The cast of Granny Jackson's Dead seated together in a living room", credit: "Image: Manchester Metropolitan University" }
+    ],
     tools: ["360° film", "Virtual reality", "Holograms"],
-    links: [],
+    links: [
+      { label: "Big Telly: Granny Jackson's Dead and its awards", url: "https://big-telly.com/portfolio/granny-jacksons-dead-2/" },
+      { label: "Manchester Met: Granny Jackson's Dead", url: "https://www.mmu.ac.uk/about-us/our-story/creative-excellence/granny-jacksons-dead" },
+      { label: "SODA: The Stage Top 50 recognition", url: "https://www.schoolofdigitalarts.mmu.ac.uk/manchester-met-research-led-immersive-theatre-experience-praised-most-innovative-in-the-stages-top-50-shows-of-2024/" }
+    ],
     files: []
   },
   {
@@ -56,8 +64,8 @@ const projects = [
     title: "The Oracle",
     category: "Interactive installation",
     year: "2026",
-    summary: "An offline light and sound system connecting environmental data with a living mycelium sculpture.",
-    description: "Created for The Guardians of Living Matter at Lowry, Salford, The Oracle combines a living mycelium sculpture by Sophy King and John-Paul Brown with an environmental light and sound system.\n\nAs creative technologist, Alasdair designed and developed the system, translating recorded environmental data into light and sound. Running offline, it replayed measurements from the previous year, offering an alternative to cloud-based generative AI.",
+    summary: "A local-AI light and sound system choreographing light around a living mycelium sculpture.",
+    description: "Created for The Guardians of Living Matter at Lowry, Salford, The Oracle combines a living mycelium sculpture by Sophy King and John-Paul Brown with an environmental light and sound system. The Oracle Mk 2 was also shown at Storytellers + Machines, and Alasdair hosted Bunker Talk #163 about the project.\n\nAs creative technologist, Alasdair designed and developed the system. Local AI choreographs the lighting, drawing on recorded environmental data alongside the sound design. The system runs offline rather than relying on cloud-based AI.",
     cover: "media/uploads/the-oracle/oracle-installation-1.jpg",
     coverAlt: "The Oracle's suspended mycelium sculpture illuminated in a gallery",
     media: [
@@ -68,25 +76,10 @@ const projects = [
     links: [
       { label: "The Oracle: artwork and photographs", url: "https://axisweb.org/artwork/behold-the-emergence-of-oracle" },
       { label: "The Oracle Mk 2", url: "https://axisweb.org/artwork/the-oracle-mk-2" },
-      { label: "The Guardians of Living Matter: review", url: "https://corridor8.co.uk/article/john-paul-brown-and-sophy-king-the-guardians-of-living-matter/" }
-    ],
-    files: []
-  },
-  {
-    title: "Would you tell me, please, which way I ought to go from here?",
-    category: "Interactive installation",
-    year: "2013",
-    summary: "A responsive floor projection exploring direction and movement.",
-    description: "Created by artist Claire Weetman and shown at the Bluecoat, Liverpool, in 2013, this interactive installation projects moving arrows onto the floor. When visitors enter the space, the arrows turn to follow them, playfully questioning who is guiding whom.\n\nAlasdair developed the camera-tracking and interactive projection software using OpenFrameworks.",
-    cover: "",
-    coverAlt: "",
-    media: [
-      { type: "video", src: "https://vimeo.com/75711846", title: "Would you tell me, please, which way I ought to go from here?", credit: "Video: Claire Weetman" }
-    ],
-    tools: ["OpenFrameworks", "Camera tracking", "Interactive projection"],
-    links: [
-      { label: "Watch on Vimeo", url: "https://vimeo.com/75711846" },
-      { label: "Claire Weetman: project background", url: "https://claireweetman.blogspot.com/2013/07/" }
+      { label: "The Guardians of Living Matter: review", url: "https://corridor8.co.uk/article/john-paul-brown-and-sophy-king-the-guardians-of-living-matter/" },
+      { label: "Northern Soul: The Lowry exhibition", url: "https://www.northernsoul.me.uk/guardians-living-matter-at-lowry-salford/" },
+      { label: "Bunker Talk #163: The Guardians of Living Matter", url: "https://www.art.mmu.ac.uk/bunkertalks/talk-163/" },
+      { label: "Storytellers + Machines", url: "https://storytellersandmachines.xyz/" }
     ],
     files: []
   },
@@ -126,15 +119,31 @@ const projects = [
   {
     title: "History Makers",
     category: "Digital heritage",
-    year: "",
-    summary: "Immersive and interactive media for museum audiences.",
-    description: "Research into bespoke digital experiences for museum audiences, using immersive and interactive media. The project is listed in Alasdair's Manchester Metropolitan University research profile.",
+    year: "2020",
+    summary: "Interactive museum experiences for the People's History Museum, shortlisted for a Digital Leaders 100 award.",
+    description: "History Makers developed digital experiences for the People's History Museum, including an interactive game about the Match Girls' Strike and an augmented-reality experience about the Grunwick strike. The collaboration was shortlisted among the top 10 Cross-Sector Digital Collaborations in the 2020 Digital Leaders 100 Awards.",
     cover: "",
     coverAlt: "",
     media: [],
     tools: ["Immersive media", "Museums", "Research"],
     links: [
+      { label: "Manchester Met: Creative AR & VR Hub shortlisted for a national award", url: "https://www.mmu.ac.uk/news-and-events/news/story/creative-ar-vr-hub-shortlisted-national-award" },
       { label: "University research profile", url: "https://www.mmu.ac.uk/about-us/faculties/arts-humanities/schools/school-of-digital-arts/staff/profile/alasdair-swenson" }
+    ],
+    files: []
+  },
+  {
+    title: "Urban Picnic — Picnic in Arcadia",
+    category: "Interactive installation",
+    year: "2010",
+    summary: "An interactive picnic connecting audiences in Liverpool and Shanghai.",
+    description: "Urban Picnic — Picnic in Arcadia was shown at the Bluecoat Gallery in Liverpool and Shanghai University in 2010. The Salford repository credits “Alastair Swenson” (a misspelling) with developing the motion tracking and Flash programming for the work.",
+    cover: "",
+    coverAlt: "",
+    media: [],
+    tools: ["Motion tracking", "Flash programming"],
+    links: [
+      { label: "Salford research repository: Urban Picnic", url: "https://salford-repository.worktribe.com/output/1458934/urban-picnic" }
     ],
     files: []
   },
@@ -359,8 +368,7 @@ const projects = [
     "Bloomin' NFT's",
     "SODA launch NFT collection",
     "ManMet AR Marketing",
-    "Plato's Living Room",
-    "Digital Clothing"
+    "Plato's Living Room"
   ].map((title) => ({
     title,
     category: "Archive",

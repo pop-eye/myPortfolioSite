@@ -32,9 +32,11 @@ The site includes a Cloudflare Web Analytics beacon configured for `alasdairswen
 
 The website includes a short privacy notice, which should be reviewed and completed for your circumstances, including applicable UK privacy requirements and any contact details. If the analytics hostname or provider changes, update the beacon and notice in `index.html`. The site also uses Google Fonts and may embed third-party videos.
 
-## Articles and profile links
+## Software, publications, talks, and profile links
 
-The articles section and footer links are in `index.html`; edit them there to add or change articles and profile links. These changes are outside the local editor's publishing scope and must be committed separately.
+The software, publications, talks, and footer links are in `index.html`; edit them there to add or change cards and links. These changes are outside the local editor's publishing scope and must be committed separately.
+
+`private-project-records.json` is a local-only archive for projects not currently shown publicly. It is ignored by Git and should not be added to a commit or uploaded to the website.
 
 ## Add or edit a project
 
