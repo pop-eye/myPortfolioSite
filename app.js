@@ -205,6 +205,11 @@ function openProject(project, index) {
 }
 
 document.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("close", () => {
+  if (dialog.open) return;
+  dialogContent.querySelectorAll("video, audio").forEach((media) => media.pause());
+  dialogContent.replaceChildren();
+});
 dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 });
