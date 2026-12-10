@@ -87,11 +87,13 @@ const projects = [
     title: "Children of Talos",
     category: "Immersive storytelling",
     year: "",
-    summary: "A speculative history told through a virtual gallery.",
-    description: "A project by David Jackson and Alasdair Swenson exploring AI-based storytelling through a virtual gallery, generative artworks and curatorial texts. The story world expands and changes through audience interaction.",
-    cover: "",
-    coverAlt: "",
-    media: [],
+    summary: "A speculative history of humans and thinking machines, told through a virtual gallery.",
+    description: "Children of Talos is a project by David Jackson and Alasdair Swenson that places storytelling at the heart of AI-based virtual production research. Set in an alternative history where humans and thinking machines have coexisted for centuries, it invites audiences into a virtual gallery of AI-generated artworks and curatorial texts. Audience interaction expands and changes the story world.\n\nThe project explores what mechanical intelligence is, what it could be and what it is not. Reimagining generative image and text tools as speculative history machines, it reflects on the illusion of AI's magical agency and the human responsibility, ownership and power behind its creation.",
+    cover: "media/uploads/children-of-talos/project-presentation.png",
+    coverAlt: "People seated in a room watching a screen showing a virtual environment",
+    media: [
+      { type: "image", src: "media/uploads/children-of-talos/project-presentation.png", alt: "People seated in a dark room watching a screen showing a virtual environment", credit: "Image: Dr. David Jackson" }
+    ],
     tools: ["Virtual production", "Generative AI", "Interactive storytelling"],
     links: [
       { label: "Read about the research", url: "https://www.art.mmu.ac.uk/staff/research/9394" }
