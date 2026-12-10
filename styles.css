@@ -9,8 +9,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .wrap{width:min(100% - 112px,1440px);margin-inline:auto}
 .site-header{height:92px;display:flex;align-items:center;justify-content:space-between;padding:0 56px;border-bottom:1px solid var(--line)}
 .brand{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-size:15px;letter-spacing:-.7px;font-weight:800;white-space:nowrap}
-.brand-mark{width:24px;height:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px;transform:rotate(-8deg)}
-.brand-mark span{background:var(--accent);border-radius:1px}.brand-mark span:nth-child(2){border-radius:100% 1px 1px 1px}.brand-mark span:nth-child(3){border-radius:1px 1px 1px 100%}
+.brand-mark{display:block;width:24px;height:24px}
 .brand-amp{font-weight:400}.brand-dot,.orange-dot{color:var(--accent)}
 .main-nav{display:flex;align-items:center;gap:38px;height:100%;font-size:12px;font-weight:600}
 .main-nav a{height:100%;display:flex;align-items:center;position:relative;color:#81837c}.main-nav a.active{color:var(--ink)}.main-nav a.active:after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--accent)}
@@ -55,7 +54,6 @@ h1>span:first-child{color:#999d90}.hero-period{font-size:.16em;color:var(--accen
 /* Digital media portfolio palette and abstract media placeholders. */
 :root{--ink:#eeedf1;--muted:#a1a1af;--paper:#101116;--line:#34343e;--accent:#b9f269}
 body{background:var(--paper)}
-.brand-mark span{border-radius:0!important}
 .main-nav a{color:#aaaab6}
 .hero-topline,.hero-bottom,.eyebrow,.end-note{color:#a1a1af}
 .hero-main{min-height:440px}
