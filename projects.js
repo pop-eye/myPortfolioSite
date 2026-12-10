@@ -135,17 +135,22 @@ const projects = [
     files: []
   },
   {
-    title: "Urban Picnic — Picnic in Arcadia",
+    title: "Urban Picnic — Picnic on the Screen",
     category: "Interactive installation",
     year: "2010",
-    summary: "An interactive picnic connecting audiences in Liverpool and Shanghai.",
-    description: "Urban Picnic — Picnic in Arcadia was shown at the Bluecoat Gallery in Liverpool and Shanghai University in 2010. The Salford repository credits “Alastair Swenson” (a misspelling) with developing the motion tracking and Flash programming for the work.",
-    cover: "",
-    coverAlt: "",
-    media: [],
-    tools: ["Motion tracking", "Flash programming"],
+    summary: "A playful shared picnic combining live video, animation and augmented reality.",
+    description: "Urban Picnic grew from Picnic on the Screen, an interactive installation by Charlotte Gould and Paul Sermon. Live camera images brought groups together in an illustrated picnic scene, where animated elements responded to their movements. The project explored how public screens and playful interaction could connect audiences in a shared virtual space.\n\nAlasdair developed the application, bringing his exploration of augmented reality to the project through motion tracking and Flash programming. The Salford repository credits him as “Alastair Swenson”. Picnic on the Screen was presented at Glastonbury in 2009, with later versions including Urban Picnic in Liverpool and Shang-Pool Picnic connecting Liverpool and Shanghai in 2010.",
+    cover: "media/uploads/urban-picnic/picnic-on-screen.png",
+    coverAlt: "Participants appear together on a virtual picnic blanket with animated characters",
+    media: [
+      { type: "image", src: "media/uploads/urban-picnic/picnic-on-screen.png", alt: "Participants on a picnic blanket surrounded by animated characters and objects on screen" },
+      { type: "video", src: "https://youtu.be/HGiJyjTR0oE", title: "Urban Picnic on the Screen" }
+    ],
+    tools: ["Augmented reality", "Motion tracking", "Flash programming", "Live video"],
     links: [
-      { label: "Salford research repository: Urban Picnic", url: "https://salford-repository.worktribe.com/output/1458934/urban-picnic" }
+      { label: "Salford research repository: Urban Picnic", url: "https://salford-repository.worktribe.com/output/1458934/urban-picnic" },
+      { label: "Picnic on the Screen: project background", url: "https://www.paulsermon.org/gould/picniconthescreen8.html" },
+      { label: "Watch Urban Picnic on YouTube", url: "https://youtu.be/HGiJyjTR0oE" }
     ],
     files: []
   },
