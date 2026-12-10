@@ -149,6 +149,7 @@ function renderMedia(item) {
     video.src = url;
     video.controls = true;
     video.preload = "metadata";
+    if (item.title) video.setAttribute("aria-label", item.title);
     if (item.poster && safeUrl(item.poster)) video.poster = safeUrl(item.poster);
     return video;
   }

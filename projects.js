@@ -122,9 +122,11 @@ const projects = [
     year: "2020",
     summary: "Interactive museum experiences for the People's History Museum, shortlisted for a Digital Leaders 100 award.",
     description: "History Makers developed digital experiences for the People's History Museum, including an interactive game about the Match Girls' Strike and an augmented-reality experience about the Grunwick strike. The collaboration was shortlisted among the top 10 Cross-Sector Digital Collaborations in the 2020 Digital Leaders 100 Awards.",
-    cover: "",
-    coverAlt: "",
-    media: [],
+    cover: "media/uploads/history-makers/museum-tablet-interactive.png",
+    coverAlt: "A visitor using an interactive tablet in a museum",
+    media: [
+      { type: "image", src: "media/uploads/history-makers/museum-tablet-interactive.png", alt: "A visitor using a tablet to explore an interactive museum display" }
+    ],
     tools: ["Immersive media", "Museums", "Research"],
     links: [
       { label: "Manchester Met: Creative AR & VR Hub shortlisted for a national award", url: "https://www.mmu.ac.uk/news-and-events/news/story/creative-ar-vr-hub-shortlisted-national-award" },
@@ -261,6 +263,7 @@ const projects = [
     cover: "media/uploads/wordpress-archive/screenshot-2023-09-24-220946.png",
     coverAlt: "Image from the Matchgirls Strike interactive",
     media: [
+      { type: "video", src: "media/uploads/matchgirls-strike/matchgirls-strike-no-voice-over.mp4", title: "Matchgirls Strike interactive (no voice-over)", poster: "media/uploads/wordpress-archive/screenshot-2023-09-24-220946.png" },
       { type: "image", src: "media/uploads/wordpress-archive/screenshot-2023-09-24-220946.png", alt: "Image from the Matchgirls Strike interactive" },
       { type: "image", src: "media/uploads/wordpress-archive/195462541_10159173324846153_8583397005342557593_n.jpg", alt: "Image from the Matchgirls Strike project" },
       { type: "image", src: "media/uploads/wordpress-archive/screenshot-2023-09-24-220807.png", alt: "Image from the Matchgirls Strike interactive" }
@@ -367,8 +370,7 @@ const projects = [
   ...[
     "Bloomin' NFT's",
     "SODA launch NFT collection",
-    "ManMet AR Marketing",
-    "Plato's Living Room"
+    "ManMet AR Marketing"
   ].map((title) => ({
     title,
     category: "Archive",
@@ -381,5 +383,21 @@ const projects = [
     tools: [],
     links: [],
     files: []
-  }))
+  })),
+  {
+    title: "Plato's Living Room",
+    category: "Archive",
+    year: "",
+    summary: "From the previous portfolio; project details to be added.",
+    description: "This project was listed in the previous portfolio. More information and media can be added here.",
+    cover: "media/uploads/platos-living-room/framed-art-and-statue.png",
+    coverAlt: "A statue, framed artwork and a vase in a living room",
+    media: [
+      { type: "image", src: "media/uploads/platos-living-room/framed-art-and-statue.png", alt: "A white statue beneath ornate framed artwork beside a blue and white vase" },
+      { type: "image", src: "media/uploads/platos-living-room/floral-sofa.png", alt: "A blue floral sofa in a room with white statues and decorative vases" }
+    ],
+    tools: [],
+    links: [],
+    files: []
+  }
 ];
